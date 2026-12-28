@@ -15,5 +15,18 @@ Some symbols and footprints in boards/*/shelf.kicad_sym and
 boards/*/shelf.pretty/ are taken from or based on the KiCad libraries and
 remain under their own terms.
 
+firmware/bay/lib/PN5180 is the PN5180 library by Andreas Trappmann, Dirk
+Carstensen, jef-sure and NuVoxel, under the GNU Lesser General Public License,
+version 2.1 or later (see the LICENSE in that folder). The bay board's firmware
+image is linked with it; its full source and build are in firmware/bay, so it
+can be rebuilt with a changed library.
+
+firmware/bay/src/tags.cpp follows the NFC coprocessor of NuVoxel Scan
+(https://github.com/nuvoxel/scan), Copyright (c) 2025-2026 NuVoxel, MIT License.
+
+The distance sensor's set-up values in firmware/bay/src/sensors.cpp are from
+GP2AP03VT00F_Arduino (https://github.com/xorbit/GP2AP03VT00F_Arduino), MIT
+License.
+
 Waveshare and other names are trademarks of their owners. This project is not
 affiliated with or endorsed by them.

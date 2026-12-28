@@ -5,7 +5,7 @@ For a two-bay shelf. For more bays, repeat the per-bay steps; the counts are in
 
 > [!NOTE]
 > Nobody has built one of these yet. The boards have not been tested, the display case
-> has not been test printed, and there is no firmware, so a build stops at step 11.
+> has not been test printed, and the [firmware](../firmware/README.md) has not run on the boards.
 
 ## 1. Print and join the rack modules
 
@@ -103,8 +103,8 @@ Measure between 5 V and ground with the multimeter, on the breakout and on the t
 
 > **Warning:** Use 5 V supplies only.
 
-> **Note:** The firmware is not written yet, so for now this is where the build stops.
+The first time, flash the controller before this step and plug the bay boards in one at a time, as in the [firmware's first power-up](../firmware/README.md#first-power-up). The controller programs each bay board.
 
 ## 12. Teach it the slots
 
-Once there is firmware: store each sensor's reading with the slots empty, then again with a spool in each. Pull the spools out one at a time and check that the right slot reacts and the right tag is read.
+With the slots empty, touch each slot on the screen and press **Teach empty**. Put a spool in each and press **Teach full**. Then hold a sheet of plain white paper where each spool's side would be and press **Teach white**. Pull the spools out one at a time and check that the right slot reacts and the right tag is read.

@@ -1,0 +1,9 @@
+# On top of the Panel's own (panel/sdkconfig.defaults, read first: see CMakeLists.txt).
+CONFIG_FILLA_PANEL_FIQ_SKU="nuvoxel-shelf"
+CONFIG_FILLA_PANEL_FIQ_HW_PREFIX="shelf"
+CONFIG_FILLA_PANEL_RELEASE_BASE="https://github.com/nuvoxel/shelf/releases"
+CONFIG_FILLA_PANEL_IMAGE_ID="nuvoxel-shelf-ws43"
+CONFIG_FILLA_PANEL_MACHINES_SCREEN=n
+# No gamepad or label printer here.
+CONFIG_BT_ENABLED=n
+CONFIG_ESP_HOSTED_ENABLE_BT_NIMBLE=n

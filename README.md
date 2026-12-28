@@ -9,7 +9,7 @@ panel runs up to 12 bays.
 > [!WARNING]
 > **This is a first prototype and you cannot finish one yet.** The boards are
 > ordered but not tested, the display case has not been test printed, and the
-> firmware is not written.
+> [firmware](firmware/README.md) has not run on the boards.
 
 ## How it fits together
 
@@ -56,6 +56,7 @@ Cables, power supplies and hardware are in the [parts list](docs/PARTS.md).
 | [printed/](printed/README.md) | STL files and print settings |
 | [cad/nuvoxel-shelf.step](cad/nuvoxel-shelf.step) | The two-bay assembly. The rack in it is a simplified stand-in |
 | [boards/](boards/README.md) | KiCad projects, schematics and order files for the three Shelf boards |
+| [firmware/](firmware/README.md) | Firmware for the controller and the bay boards |
 
 ## Which backbox revision?
 
@@ -74,5 +75,6 @@ See [CONTRIBUTING.md](CONTRIBUTING.md). To report a safety problem, see
 
 ## License
 
-Apache-2.0. See [LICENSE](LICENSE) and [NOTICE](NOTICE). The rack is
+Apache-2.0. See [LICENSE](LICENSE) and [NOTICE](NOTICE). The tag reader library in
+`firmware/bay/lib/PN5180` is LGPL-2.1. The rack is
 KR_Design's work under its own terms.
