@@ -1,5 +1,10 @@
 # NuVoxel Shelf
 
+> [!IMPORTANT]
+> **Moved to [nuvoxel/panel](https://github.com/nuvoxel/panel/tree/main/hardware/shelf).** The Shelf's
+> boards, CAD, printed parts and build steps are in its `hardware/shelf` folder, with their history,
+> next to the firmware that runs it. This repository is archived and no longer updated.
+
 A filament rack that reads the NFC tag on each spool, senses which slots are
 full and lights up the one you want. Each bay holds two spools, and one touch
 panel runs up to 12 bays.
